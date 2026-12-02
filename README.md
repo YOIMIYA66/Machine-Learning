@@ -11,7 +11,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3.0-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](ml_models.py)
 [![Baidu ERNIE](https://img.shields.io/badge/LLM-Baidu%20AI%20Studio%20ERNIE-2932E1?style=flat-square&logo=baidu&logoColor=white)](baidu_llm.py)
 
-[✨ 核心亮点](#-项目背景与核心亮点) · [🏗️ 系统架构](#-系统全景架构) · [🔬 技术模块](#-主要技术模块) · [🏁 快速上手](#-新手快速上手) · [📚 术语表](#-机器学习术语速查) · [📖 详细文档](项目介绍文档.md)
+[✨ 核心亮点](#-项目背景与核心亮点) · [🏗️ 系统架构](#-系统全景架构) · [🔬 技术模块](#-主要技术模块) · [🏁 快速上手](#-新手快速上手) · [📚 术语表](#-机器学习术语速查--faq) · [📖 详细文档](项目介绍文档.md)
 
 </div>
 
