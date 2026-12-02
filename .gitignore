@@ -1,0 +1,40 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs & runtime outputs
+*.log
+ml_api.log
+test_report.json
+
+# Vector database & user uploads (generated locally at runtime)
+chroma_db/
+uploads/*
+!uploads/.gitkeep
+
+# IDE & editor settings
+.idea/
+.vscode/
+.comate/
+*.iml
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
